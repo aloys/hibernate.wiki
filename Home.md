@@ -23,7 +23,7 @@ need to learned including a new query language, complex configuration, caching m
 
 
 
-[1]: Hibernate Wikipedia <https://en.wikipedia.org/wiki/Hibernate_(framework)>
-[2]: Object Relational Impedance Mismatch Wikipedia <https://en.wikipedia.org/wiki/Object-relational_impedance_mismatch>
-[3]: Hibernate Recipes: A Problem-Solution Approach, Gary Mak and Srinivas Guruzu
++ [1]: Hibernate Wikipedia <https://en.wikipedia.org/wiki/Hibernate_(framework)>
++ [2]: Object Relational Impedance Mismatch Wikipedia <https://en.wikipedia.org/wiki/Object-relational_impedance_mismatch>
++ [3]: Hibernate Recipes: A Problem-Solution Approach, Gary Mak and Srinivas Guruzu
 
