@@ -23,7 +23,7 @@ Using [JDBC](https://en.wikipedia.org/wiki/Java_Database_Connectivity) Hibernate
 
 | **Interface**        | **Description**           | 
 | ------------- |-------------| 
-|  **EntityManagerFactory**  |https://docs.oracle.com/javaee/7/api/javax/persistence/EntityManagerFactory.html| 
+|  **EntityManagerFactory**  | [TEST] (https://docs.oracle.com/javaee/7/api/javax/persistence/EntityManagerFactory.html) | 
 |  **EntityManager**   |https://docs.oracle.com/javaee/7/api/javax/persistence/EntityManager.html| 
 |  **EntityTransaction**  |https://docs.oracle.com/javaee/7/api/javax/persistence/EntityTransaction.html| 
 |  **Query** |https://docs.oracle.com/javaee/7/api/javax/persistence/Query.html| 
