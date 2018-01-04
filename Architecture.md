@@ -1,3 +1,3 @@
 # 02 Architecture
 
-![Test](http://127.0.0.1:4567/images/Hibernate_Architecture.jpg )
+![Hibernate Architecture](https://github.com/aloys/hibernate/blob/master/Hibernate_Archicture.jpg )
