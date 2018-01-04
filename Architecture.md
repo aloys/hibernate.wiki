@@ -4,7 +4,7 @@
 
 A **Java Application** using Hibernate framework contains **hibernate configuration** (hibernate.cfg.xml / hibernate.properties) and also **entity mappings** as annotation or xml configuration.
 
-This Java application interacts with Hibernate via **Hibernate API** or **JPA API**, both share the _same Hibernate implementation_. Using [JDBC](https://en.wikipedia.org/wiki/Java_Database_Connectivity) Hibernate can interact with supported relation **database**. In case this application is deployed in an Application Server or lightweight container like Spring, Hibernate can access transaction manager service via [JTA API](https://en.wikipedia.org/wiki/Java_Transaction_API) . and other service like Datasource connection pool via [JNDI API](https://en.wikipedia.org/wiki/Java_Naming_and_Directory_Interface).
+This Java application interacts with Hibernate via **Hibernate API** or **JPA API**, both share the _same Hibernate implementation_. Using [JDBC](https://en.wikipedia.org/wiki/Java_Database_Connectivity) Hibernate can interact with supported relation **database**. In case this application is deployed in an Application Server or lightweight container like Spring, Hibernate can access transaction manager service via [JTA API](https://en.wikipedia.org/wiki/Java_Transaction_API) and perform components lookup (datasource, session factory, transaction manager ...)[JNDI API](https://en.wikipedia.org/wiki/Java_Naming_and_Directory_Interface).
 
 ## Hibernate API
 
