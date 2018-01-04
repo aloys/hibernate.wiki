@@ -13,7 +13,7 @@ Using [JDBC](https://en.wikipedia.org/wiki/Java_Database_Connectivity) Hibernate
 ## Hibernate API
 
 | **Interface**        | **Description**           | 
-| ------------- |:-------------:| 
+| ------------- |-------------| 
 |  **SessionFactory**  |https://docs.jboss.org/hibernate/orm/5.2/javadocs/org/hibernate/SessionFactory.html| 
 |  **Session**   |https://docs.jboss.org/hibernate/orm/5.2/javadocs/org/hibernate/Session.html| 
 |  **Transaction**  |https://docs.jboss.org/hibernate/orm/5.2/javadocs/org/hibernate/Transaction.html| 
@@ -22,7 +22,7 @@ Using [JDBC](https://en.wikipedia.org/wiki/Java_Database_Connectivity) Hibernate
 ## JPA API
 
 | **Interface**        | **Description**           | 
-| ------------- |:-------------:| 
+| ------------- |-------------| 
 |  **EntityManagerFactory**  |https://docs.oracle.com/javaee/7/api/javax/persistence/EntityManagerFactory.html| 
 |  **EntityManager**   |https://docs.oracle.com/javaee/7/api/javax/persistence/EntityManager.html| 
 |  **EntityTransaction**  |https://docs.oracle.com/javaee/7/api/javax/persistence/EntityTransaction.html| 
