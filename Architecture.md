@@ -14,16 +14,16 @@ Using [JDBC](https://en.wikipedia.org/wiki/Java_Database_Connectivity) Hibernate
 
 | **Interface**        | **Description**           | 
 | ------------- |:-------------:| 
-|  SessionFactory  | https://docs.jboss.org/hibernate/orm/5.2/javadocs/org/hibernate/SessionFactory.html | 
-|  Session   | https://docs.jboss.org/hibernate/orm/5.2/javadocs/org/hibernate/Session.html| 
-|  Transaction  |https://docs.jboss.org/hibernate/orm/5.2/javadocs/org/hibernate/Transaction.html | 
-|  Query | https://docs.jboss.org/hibernate/orm/5.2/javadocs/org/hibernate/Query.html | 
+|  **SessionFactory**  | https://docs.jboss.org/hibernate/orm/5.2/javadocs/org/hibernate/SessionFactory.html | 
+|  **Session**   | https://docs.jboss.org/hibernate/orm/5.2/javadocs/org/hibernate/Session.html| 
+|  **Transaction**  |https://docs.jboss.org/hibernate/orm/5.2/javadocs/org/hibernate/Transaction.html | 
+|  **Query** | https://docs.jboss.org/hibernate/orm/5.2/javadocs/org/hibernate/Query.html | 
 
 ## JPA API
 
 | **Interface**        | **Description**           | 
 | ------------- |:-------------:| 
-|  **EntityManagerFactory**  | https://docs.jboss.org/hibernate/orm/5.2/javadocs/org/hibernate/SessionFactory.html | 
-|  Session   | https://docs.jboss.org/hibernate/orm/5.2/javadocs/org/hibernate/Session.html| 
-|  Transaction  |https://docs.jboss.org/hibernate/orm/5.2/javadocs/org/hibernate/Transaction.html | 
-|  Query | https://docs.jboss.org/hibernate/orm/5.2/javadocs/org/hibernate/Query.html | 
+|  **EntityManagerFactory**  | https://docs.oracle.com/javaee/7/api/javax/persistence/EntityManagerFactory.html | 
+|  **EntityManager**   | https://docs.oracle.com/javaee/7/api/javax/persistence/EntityManager.html | 
+|  **EntityTransaction**  |https://docs.oracle.com/javaee/7/api/javax/persistence/EntityTransaction.html | 
+|  **Query** | https://docs.oracle.com/javaee/7/api/javax/persistence/Query.html | 
