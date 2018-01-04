@@ -1,6 +1,6 @@
 # 02 Architecture
 
-![Hibernate Architecture](https://github.com/aloys/hibernate/blob/master/Hibernate_Archicture.jpg )
+![Hibernate Architecture](https://github.com/aloys/hibernate/blob/master/images/Hibernate_Architecture.svg )
 
 A **Java Application** using Hibernate framework contains **hibernate configuration** (hibernate.cfg.xml / hibernate.properties) and also **entity mappings** as annotation or xml configuration.
 
