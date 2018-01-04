@@ -14,11 +14,14 @@ Using [JDBC](https://en.wikipedia.org/wiki/Java_Database_Connectivity) Hibernate
 
 | **Interface**        | **Description**           | 
 | ------------- |:-------------:| 
-|  SessionFactory [1] | | 
-|  [Session] (https://docs.jboss.org/hibernate/orm/5.2/javadocs/org/hibernate/Session.html )   | | 
-|  [Transaction] (https://docs.jboss.org/hibernate/orm/5.2/javadocs/org/hibernate/Transaction.html )  | | 
-|  [Query] ( https://docs.jboss.org/hibernate/orm/5.2/javadocs/org/hibernate/Query.html )   | | 
+|  SessionFactory [1]  | | 
+|  Session   | | 
+|  Transaction  | | 
+|  Query | | 
 
-[1] ( https://docs.jboss.org/hibernate/orm/5.2/javadocs/org/hibernate/SessionFactory.html ) 
+[1]: (https://docs.jboss.org/hibernate/orm/5.2/javadocs/org/hibernate/SessionFactory.html ) 
+[2]: (https://docs.jboss.org/hibernate/orm/5.2/javadocs/org/hibernate/Session.html)
+[3]: (https://docs.jboss.org/hibernate/orm/5.2/javadocs/org/hibernate/Transaction.html)
+[4]: (https://docs.jboss.org/hibernate/orm/5.2/javadocs/org/hibernate/Query.html)
 
 ## JPA API
